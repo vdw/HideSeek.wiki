@@ -23,6 +23,15 @@ $('#search').hideseek({
 * options: _plain text_
 ```javascript
 $('#search').hideseek({
+	nodata: ''
+});
+```
+
+### "_attribute_" option
+* Where to search
+* options: _text_, _alt_, _title_
+```javascript
+$('#search').hideseek({
 	attribute: 'text'
 });
 ```
