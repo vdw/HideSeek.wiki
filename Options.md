@@ -8,3 +8,12 @@ $('#search').hideseek({
       navigation: false
 });
 ```
+
+### "_list_" option
+* The list that holds the data
+* options: _element class_
+```javascript
+$('#search').hideseek({
+	list: '.hideseek-data',
+});
+```
