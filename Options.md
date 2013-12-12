@@ -35,3 +35,23 @@ $('#search').hideseek({
 	attribute: 'text'
 });
 ```
+
+### "_highlight_" option
+* Highlight the matched portion of text (wraps with <mark class="highlight"> tag)
+* options: _false_, _true_
+```javascript
+$('#search').hideseek({
+	highlight: false
+});
+```
+
+### "_navigation_" option
+* Enables the selection by using the key arrows (up - down)
+* and selects the item with the return key, if the item is a link
+* the it redirects else fills the input with the item's text
+* options: _false_, _true_
+```javascript
+$('#search').hideseek({
+	navigation: false
+});
+```
