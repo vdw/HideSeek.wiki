@@ -1,3 +1,4 @@
+[Table of Contents](https://github.com/vdw/HideSeek/wiki/_pages)
 ### Default Options
 ```javascript
 $('#search').hideseek({
