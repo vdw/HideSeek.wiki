@@ -6,7 +6,7 @@
 <script type="text/javascript" src="jquery-2.0.2.min.js">
 ```
 
-### Next include HideSeek
+### Include HideSeek
 ```javascript
 <script type="text/javascript" src="jquery.hideseek.min.js">
 ```
