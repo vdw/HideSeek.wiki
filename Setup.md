@@ -1,4 +1,5 @@
-# Setup instructions
+[Table of Contents](https://github.com/vdw/HideSeek/wiki/_pages)
+## Setup instructions
 
 ### Include jQuery at your document's footer
 ```javascript
