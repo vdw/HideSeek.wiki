@@ -13,6 +13,7 @@ $('#search').hideseek({
 ### "_list_" option
 * The list that holds the data
 * options: _element class_
+
 ```javascript
 $('#search').hideseek({
 	list: '.hideseek-data'
@@ -22,6 +23,7 @@ $('#search').hideseek({
 ### "_nodata_" option
 * The text that appears when no results are available
 * options: _plain text_
+
 ```javascript
 $('#search').hideseek({
 	nodata: ''
@@ -31,6 +33,7 @@ $('#search').hideseek({
 ### "_attribute_" option
 * Where to search
 * options: _text_, _alt_, _title_
+
 ```javascript
 $('#search').hideseek({
 	attribute: 'text'
@@ -40,6 +43,7 @@ $('#search').hideseek({
 ### "_highlight_" option
 * Highlight the matched portion of text (wraps with <mark class="highlight"> tag)
 * options: _false_, _true_
+
 ```javascript
 $('#search').hideseek({
 	highlight: false
@@ -51,6 +55,7 @@ $('#search').hideseek({
 * and selects the item with the return key, if the item is a link
 * the it redirects else fills the input with the item's text
 * options: _false_, _true_
+
 ```javascript
 $('#search').hideseek({
 	navigation: false
