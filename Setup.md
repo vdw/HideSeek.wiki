@@ -22,7 +22,7 @@
 ```
 or
 ```html
-<input id="search" name="search" type="text" data-list=".list">
+<input id="search" name="search" placeholder="Start typing here" type="text" data-list=".list">
 <div class="list">
   <span>item 1</span>
   <span>...</span>
