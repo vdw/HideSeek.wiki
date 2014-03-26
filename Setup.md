@@ -42,5 +42,6 @@ $(document).ready(function() {
 
 **Using a data attribute**
 ```html
-<div id="search" data-toggle="hideseek">
+<input id="search" name="search" placeholder="Start typing here" type="text" data-toggle="hideseek" data-list=".list">
+...
 ```
