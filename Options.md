@@ -36,6 +36,8 @@ $('#search').hideseek({
 });
 ```
 
+***
+
 ### "_attribute_" option
 * Where to search
 * options: _text_, _alt_, _title_
@@ -45,6 +47,8 @@ $('#search').hideseek({
 	attribute: 'text'
 });
 ```
+
+***
 
 ### "_highlight_" option
 * Highlight the matched portion of text (wraps with `<mark class="highlight">` tag)
@@ -56,6 +60,8 @@ $('#search').hideseek({
 });
 ```
 
+***
+
 ### "_ignore_" option
 * Ignore elements with specific class or id (`<li class="ignore-me">element</li>`)
 * options: _class_name_
@@ -65,6 +71,8 @@ $('#search').hideseek({
 	ignore: '.ignore-me'
 });
 ```
+
+***
 
 ### "_navigation_" option
 * Enables the selection by using the key arrows (up - down)
@@ -77,6 +85,8 @@ $('#search').hideseek({
 	navigation: false
 });
 ```
+
+***
 
 ### "_ignore_accents_" option
 * Ignore accented characters (`<li>Michèle</li>`)
