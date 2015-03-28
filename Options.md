@@ -43,7 +43,7 @@ $('#search').hideseek({
 ```
 
 ### "_highlight_" option
-* Highlight the matched portion of text (wraps with <mark class="highlight"> tag)
+* Highlight the matched portion of text (wraps with `<mark class="highlight">` tag)
 * options: _false_, _true_
 
 ```javascript
@@ -53,7 +53,7 @@ $('#search').hideseek({
 ```
 
 ### "_ignore_" option
-* Ignore elements with specific class or id (<li class="ignore-me">element</li>)
+* Ignore elements with specific class or id (`<li class="ignore-me">element</li>`)
 * options: _class_name_
 
 ```javascript
