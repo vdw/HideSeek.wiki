@@ -50,6 +50,16 @@ $('#search').hideseek({
 });
 ```
 
+### "_ignore_" option
+* Ignore elements with specific class or id (<li class="ignore-me">element</li>)
+* options: _class_name_
+
+```javascript
+$('#search').hideseek({
+	ignore: '.ignore-me'
+});
+```
+
 ### "_navigation_" option
 * Enables the selection by using the key arrows (up - down)
 * and selects the item with the return key, if the item is a link
