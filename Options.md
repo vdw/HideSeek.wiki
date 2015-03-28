@@ -71,3 +71,13 @@ $('#search').hideseek({
 	navigation: false
 });
 ```
+
+### "_ignore_accents_" option
+* Ignore accented characters (<li>Michèle</li>)
+* options: _false_, _true_
+
+```javascript
+$('#search').hideseek({
+	ignore_accents: true
+});
+```
