@@ -12,6 +12,8 @@ $('#search').hideseek({
 });
 ```
 
+***
+
 ### "_list_" option
 * The list that holds the data
 * options: _element class_
@@ -21,6 +23,8 @@ $('#search').hideseek({
 	list: '.hideseek-data'
 });
 ```
+
+***
 
 ### "_nodata_" option
 * The text that appears when no results are available
