@@ -2,11 +2,13 @@
 ### Default Options
 ```javascript
 $('#search').hideseek({
-      list:       '.hideseek-data',
-      nodata:     '',
-      attribute:  'text',
-      highlight:  false,
-      navigation: false
+      list:           '.hideseek-data',
+      nodata:         '',
+      attribute:      'text',
+      highlight:      false,
+      ignore:         '',
+      navigation:     false,
+      ignore_accents: false
 });
 ```
 
