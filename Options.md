@@ -75,7 +75,7 @@ $('#search').hideseek({
 ```
 
 ### "_ignore_accents_" option
-* Ignore accented characters (<li>Michèle</li>)
+* Ignore accented characters (`<li>Michèle</li>`)
 * options: _false_, _true_
 
 ```javascript
