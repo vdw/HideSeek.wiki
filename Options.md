@@ -100,3 +100,15 @@ $('#search').hideseek({
 	ignore_accents: true
 });
 ```
+
+***
+
+### "_hidden_mode_" option
+* Hides the list and shows only the query results
+* options: _false_, _true_
+
+```javascript
+$('#search').hideseek({
+	hidden_mode: true
+});
+```
