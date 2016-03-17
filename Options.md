@@ -112,3 +112,16 @@ $('#search').hideseek({
 	hidden_mode: true
 });
 ```
+
+***
+
+### "_min_chars_" option
+* Sets the minimum required characters to search
+* options: _integer_
+* default: 1
+
+```javascript
+$('#search').hideseek({
+	min_chars: 3
+});
+```
