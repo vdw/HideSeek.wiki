@@ -29,7 +29,7 @@ or
   <span>item 2</span>
 </div>
 ```
-or any similar structure...
+or any similar structure... e.g. using [tables](https://github.com/vdw/HideSeek/issues/38).
 
 ### Initialize HideSeek using the following two ways
 
