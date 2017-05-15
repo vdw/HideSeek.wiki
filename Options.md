@@ -56,6 +56,18 @@ $('#search').hideseek({
 
 ***
 
+### "_matches_" option
+* Matches user's query and data against regular expressions
+* options: _hash object_
+
+```javascript
+$('#search').hideseek({
+	matches: { '^ale$': 'male' }
+});
+```
+
+***
+
 ### "_highlight_" option
 * Highlight the matched portion of text (wraps with `<mark class="highlight">` tag)
 * options: _false_, _true_
