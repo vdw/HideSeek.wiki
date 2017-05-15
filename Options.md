@@ -8,10 +8,13 @@ $('#search').hideseek({
       list:           '.hideseek-data',
       nodata:         '',
       attribute:      'text',
+      matches:        false,
       highlight:      false,
       ignore:         '',
       navigation:     false,
-      ignore_accents: false
+      ignore_accents: false,
+      hidden_mode:    false,
+      min_chars:      1
 });
 ```
 
